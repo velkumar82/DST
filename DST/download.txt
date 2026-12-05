@@ -1,0 +1,992 @@
+7.1s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.1s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.1s 3 0.00s - to python to disable frozen modules.
+7.1s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+7.7s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.7s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.7s 7 0.00s - to python to disable frozen modules.
+7.7s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+10.0s 9 pipeline copies found: ['/kaggle/input/datasets/velkumark/dset-pipeline/dset-pipeline', '/kaggle/input/notebooks/velkumark/notebooka4b6efc11f/dset-pipeline']
+30.4s 10 code from /kaggle/input/datasets/velkumark/dset-pipeline/dset-pipeline | results from /kaggle/input/notebooks/velkumark/notebooka4b6efc11f/dset-pipeline
+30.4s 11 ['BM25', 'DSET', 'DSET-C', 'DSET-CT', 'DSET-S', 'DSET-SC', 'DSET-T', 'SPECTER', 'SPECTER2', 'SciNCL', 'TF-IDF']
+48.9s 12 gradio 6.30.0 requires pillow<13.0,>=8.0, but you have pillow 13.0.0 which is incompatible.
+48.9s 13 diffusers 0.42.0 requires huggingface-hub<3.0,>=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.
+55.9s 14 GPU: Tesla T4
+56.0s 15 {
+56.0s 16 "filter_counts": {
+56.0s 17 "raw": 72961,
+56.0s 18 "fail_F2": 2008,
+56.0s 19 "fail_F5": 870,
+56.0s 20 "fail_F3": 33408,
+56.0s 21 "future_citations_dropped": 408,
+56.0s 22 "papers_with_outgoing_refs": 28959
+56.0s 23 },
+56.0s 24 "papers": 36675,
+56.0s 25 "citation_edges": 126698,
+56.0s 26 "mean_out_refs": 3.45,
+56.0s 27 "median_out_refs": 2.0,
+56.0s 28 "split": {
+56.0s 29 
+56.0s 30 >> python -m dset.baselines --config config_fast.yaml --only SPECTER2
+69.2s 31 05:02:12 | baselines | running SPECTER2 (allenai/specter2_base)
+69.4s 32 05:02:12 | baselines | running SPECTER2 (allenai/specter2_base)
+83.6s 33 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+83.6s 34 I0000 00:00:1796360547.054695      67 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+83.8s 35 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+83.8s 36 I0000 00:00:1796360547.054695      67 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+83.8s 37 
+83.8s 38 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+83.8s 39 I0000 00:00:1796360547.054695      67 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+92.3s 40 Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  50%|█████     | 2/4 [00:00<00:00, 13.68it/s]Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  50%|█████     | 2/4 [00:00<00:00, 13.68it/s]
+92.6s 41 Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  50%|█████     | 2/4 [00:00<00:00, 13.68it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00,  8.24it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00,  8.76it/s]
+92.6s 42 WARNING:adapters.model_mixin:There are adapters available but none are activated for the forward pass.
+92.6s 43 05:02:36 | baselines | active adapters: Stack[proximity]
+92.6s 44 INFO:baselines:active adapters: Stack[proximity]
+92.8s 45 Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00,  8.24it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00,  8.76it/s]
+92.8s 46 WARNING:adapters.model_mixin:There are adapters available but none are activated for the forward pass.
+92.8s 47 INFO:baselines:active adapters: Stack[proximity]
+92.8s 48 
+92.8s 49 Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00,  8.24it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00,  8.76it/s]
+92.8s 50 WARNING:adapters.model_mixin:There are adapters available but none are activated for the forward pass.
+92.8s 51 INFO:baselines:active adapters: Stack[proximity]
+92.8s 52 05:02:36 | baselines | active adapters: Stack[proximity]
+96.0s 53 05:02:39 | baselines |   encoded 128/36675
+96.0s 54 INFO:baselines:  encoded 128/36675
+96.2s 55 05:02:39 | baselines |   encoded 128/36675
+96.2s 56 INFO:baselines:  encoded 128/36675
+96.2s 57 
+96.2s 58 INFO:baselines:  encoded 128/36675
+141.4s 59 05:03:24 | baselines |   encoded 6528/36675
+141.4s 60 INFO:baselines:  encoded 6528/36675
+141.6s 61 INFO:baselines:  encoded 6528/36675
+141.6s 62 
+141.6s 63 INFO:baselines:  encoded 6528/36675
+141.6s 64 05:03:24 | baselines |   encoded 6528/36675
+189.8s 65 INFO:baselines:  encoded 12928/36675
+189.8s 66 05:04:13 | baselines |   encoded 12928/36675
+190.0s 67 05:04:13 | baselines |   encoded 12928/36675
+190.0s 68 INFO:baselines:  encoded 12928/36675
+190.0s 69 
+190.0s 70 INFO:baselines:  encoded 12928/36675
+244.0s 71 05:05:07 | baselines |   encoded 19328/36675
+244.0s 72 INFO:baselines:  encoded 19328/36675
+244.2s 73 05:05:07 | baselines |   encoded 19328/36675
+244.2s 74 INFO:baselines:  encoded 19328/36675
+244.2s 75 
+244.2s 76 INFO:baselines:  encoded 19328/36675
+301.8s 77 INFO:baselines:  encoded 25728/36675
+301.8s 78 05:06:05 | baselines |   encoded 25728/36675
+302.0s 79 INFO:baselines:  encoded 25728/36675
+302.0s 80 
+302.0s 81 INFO:baselines:  encoded 25728/36675
+302.0s 82 05:06:05 | baselines |   encoded 25728/36675
+362.9s 83 INFO:baselines:  encoded 32128/36675
+362.9s 84 05:07:06 | baselines |   encoded 32128/36675
+363.1s 85 05:07:06 | baselines |   encoded 32128/36675
+363.1s 86 INFO:baselines:  encoded 32128/36675
+363.1s 87 
+363.1s 88 INFO:baselines:  encoded 32128/36675
+407.6s 89 INFO:baselines:SPECTER2: MAP@10=0.2346
+407.6s 90 05:07:51 | baselines | SPECTER2: MAP@10=0.2346
+407.8s 91 05:07:51 | baselines | SPECTER2: MAP@10=0.2346
+407.8s 92 INFO:baselines:SPECTER2: MAP@10=0.2346
+407.8s 93 
+407.8s 94 INFO:baselines:SPECTER2: MAP@10=0.2346
+411.7s 95 >> python -m dset.train --config config_fast.yaml --seed 42 --modalities SCT --backbone allenai/specter2_base --run_name DSET2 --max_epochs 12 --modality_dropout 0.3 --save_ckpt
+420.7s 96 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+420.7s 97 I0000 00:00:1796360884.128827     126 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+420.9s 98 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+420.9s 99 I0000 00:00:1796360884.128827     126 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+420.9s 100 
+420.9s 101 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+420.9s 102 I0000 00:00:1796360884.128827     126 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+441.8s 103 INFO:DSET2-s42:tokenised 36675 papers -> data_fast/processed/tokens_allenai__specter2_base_192.pt
+441.8s 104 05:08:25 | DSET2-s42 | tokenised 36675 papers -> data_fast/processed/tokens_allenai__specter2_base_192.pt
+442.0s 105 05:08:25 | DSET2-s42 | max_epochs=12 modality_dropout=0.3 backbone=allenai/specter2_base
+442.0s 106 05:08:25 | DSET2-s42 | mods=SCT N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+442.0s 107 INFO:DSET2-s42:max_epochs=12 modality_dropout=0.3 backbone=allenai/specter2_base
+442.0s 108 INFO:DSET2-s42:mods=SCT N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+442.0s 109 05:08:25 | DSET2-s42 | tokenised 36675 papers -> data_fast/processed/tokens_allenai__specter2_base_192.pt
+442.0s 110 05:08:25 | DSET2-s42 | max_epochs=12 modality_dropout=0.3 backbone=allenai/specter2_base
+442.0s 111 05:08:25 | DSET2-s42 | mods=SCT N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+442.0s 112 INFO:DSET2-s42:tokenised 36675 papers -> data_fast/processed/tokens_allenai__specter2_base_192.pt
+442.0s 113 INFO:DSET2-s42:max_epochs=12 modality_dropout=0.3 backbone=allenai/specter2_base
+442.0s 114 INFO:DSET2-s42:mods=SCT N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+442.0s 115 
+442.0s 116 INFO:DSET2-s42:tokenised 36675 papers -> data_fast/processed/tokens_allenai__specter2_base_192.pt
+442.0s 117 INFO:DSET2-s42:max_epochs=12 modality_dropout=0.3 backbone=allenai/specter2_base
+442.0s 118 INFO:DSET2-s42:mods=SCT N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+978.1s 119 INFO:DSET2-s42:epoch 1: loss=0.3153 val MAP@10=0.1775
+978.1s 120 05:17:21 | DSET2-s42 | epoch 1: loss=0.3153 val MAP@10=0.1775
+978.3s 121 INFO:DSET2-s42:epoch 1: loss=0.3153 val MAP@10=0.1775
+978.3s 122 
+978.3s 123 INFO:DSET2-s42:epoch 1: loss=0.3153 val MAP@10=0.1775
+978.3s 124 05:17:21 | DSET2-s42 | epoch 1: loss=0.3153 val MAP@10=0.1775
+1401.0s 125 05:24:24 | DSET2-s42 | epoch 2: loss=0.2771 val MAP@10=0.1842
+1401.0s 126 INFO:DSET2-s42:epoch 2: loss=0.2771 val MAP@10=0.1842
+1401.3s 127 05:24:24 | DSET2-s42 | epoch 2: loss=0.2771 val MAP@10=0.1842
+1401.3s 128 INFO:DSET2-s42:epoch 2: loss=0.2771 val MAP@10=0.1842
+1401.3s 129 
+1401.3s 130 INFO:DSET2-s42:epoch 2: loss=0.2771 val MAP@10=0.1842
+1935.6s 131 05:33:19 | DSET2-s42 | epoch 3: loss=0.2631 val MAP@10=0.2083
+1935.6s 132 INFO:DSET2-s42:epoch 3: loss=0.2631 val MAP@10=0.2083
+1935.8s 133 INFO:DSET2-s42:epoch 3: loss=0.2631 val MAP@10=0.2083
+1935.8s 134 
+1935.8s 135 INFO:DSET2-s42:epoch 3: loss=0.2631 val MAP@10=0.2083
+1935.8s 136 05:33:19 | DSET2-s42 | epoch 3: loss=0.2631 val MAP@10=0.2083
+2358.3s 137 INFO:DSET2-s42:epoch 4: loss=0.2473 val MAP@10=0.2035
+2358.3s 138 05:40:21 | DSET2-s42 | epoch 4: loss=0.2473 val MAP@10=0.2035
+2358.5s 139 05:40:21 | DSET2-s42 | epoch 4: loss=0.2473 val MAP@10=0.2035
+2358.5s 140 INFO:DSET2-s42:epoch 4: loss=0.2473 val MAP@10=0.2035
+2358.5s 141 
+2358.5s 142 INFO:DSET2-s42:epoch 4: loss=0.2473 val MAP@10=0.2035
+2891.2s 143 05:49:14 | DSET2-s42 | epoch 5: loss=0.2434 val MAP@10=0.2179
+2891.2s 144 INFO:DSET2-s42:epoch 5: loss=0.2434 val MAP@10=0.2179
+2891.4s 145 05:49:14 | DSET2-s42 | epoch 5: loss=0.2434 val MAP@10=0.2179
+2891.4s 146 INFO:DSET2-s42:epoch 5: loss=0.2434 val MAP@10=0.2179
+2891.4s 147 
+2891.4s 148 INFO:DSET2-s42:epoch 5: loss=0.2434 val MAP@10=0.2179
+3314.2s 149 05:56:17 | DSET2-s42 | epoch 6: loss=0.2371 val MAP@10=0.2228
+3314.2s 150 INFO:DSET2-s42:epoch 6: loss=0.2371 val MAP@10=0.2228
+3314.4s 151 05:56:17 | DSET2-s42 | epoch 6: loss=0.2371 val MAP@10=0.2228
+3314.4s 152 INFO:DSET2-s42:epoch 6: loss=0.2371 val MAP@10=0.2228
+3314.4s 153 
+3314.4s 154 INFO:DSET2-s42:epoch 6: loss=0.2371 val MAP@10=0.2228
+3846.9s 155 06:05:10 | DSET2-s42 | epoch 7: loss=0.2335 val MAP@10=0.2256
+3846.9s 156 INFO:DSET2-s42:epoch 7: loss=0.2335 val MAP@10=0.2256
+3847.2s 157 06:05:10 | DSET2-s42 | epoch 7: loss=0.2335 val MAP@10=0.2256
+3847.2s 158 INFO:DSET2-s42:epoch 7: loss=0.2335 val MAP@10=0.2256
+3847.2s 159 
+3847.2s 160 INFO:DSET2-s42:epoch 7: loss=0.2335 val MAP@10=0.2256
+4269.5s 161 06:12:12 | DSET2-s42 | epoch 8: loss=0.2242 val MAP@10=0.2292
+4269.5s 162 INFO:DSET2-s42:epoch 8: loss=0.2242 val MAP@10=0.2292
+4269.7s 163 06:12:12 | DSET2-s42 | epoch 8: loss=0.2242 val MAP@10=0.2292
+4269.7s 164 INFO:DSET2-s42:epoch 8: loss=0.2242 val MAP@10=0.2292
+4269.7s 165 
+4269.7s 166 INFO:DSET2-s42:epoch 8: loss=0.2242 val MAP@10=0.2292
+4802.1s 167 06:21:05 | DSET2-s42 | epoch 9: loss=0.2222 val MAP@10=0.2352
+4802.1s 168 INFO:DSET2-s42:epoch 9: loss=0.2222 val MAP@10=0.2352
+4802.3s 169 06:21:05 | DSET2-s42 | epoch 9: loss=0.2222 val MAP@10=0.2352
+4802.3s 170 INFO:DSET2-s42:epoch 9: loss=0.2222 val MAP@10=0.2352
+4802.3s 171 
+4802.3s 172 INFO:DSET2-s42:epoch 9: loss=0.2222 val MAP@10=0.2352
+5224.8s 173 06:28:08 | DSET2-s42 | epoch 10: loss=0.2186 val MAP@10=0.2401
+5224.8s 174 INFO:DSET2-s42:epoch 10: loss=0.2186 val MAP@10=0.2401
+5225.1s 175 06:28:08 | DSET2-s42 | epoch 10: loss=0.2186 val MAP@10=0.2401
+5225.1s 176 INFO:DSET2-s42:epoch 10: loss=0.2186 val MAP@10=0.2401
+5225.1s 177 
+5225.1s 178 INFO:DSET2-s42:epoch 10: loss=0.2186 val MAP@10=0.2401
+5757.9s 179 INFO:DSET2-s42:epoch 11: loss=0.2132 val MAP@10=0.2348
+5757.9s 180 06:37:01 | DSET2-s42 | epoch 11: loss=0.2132 val MAP@10=0.2348
+5758.1s 181 06:37:01 | DSET2-s42 | epoch 11: loss=0.2132 val MAP@10=0.2348
+5758.1s 182 INFO:DSET2-s42:epoch 11: loss=0.2132 val MAP@10=0.2348
+5758.1s 183 
+5758.1s 184 INFO:DSET2-s42:epoch 11: loss=0.2132 val MAP@10=0.2348
+6180.3s 185 06:44:03 | DSET2-s42 | epoch 12: loss=0.2117 val MAP@10=0.2389
+6180.3s 186 INFO:DSET2-s42:epoch 12: loss=0.2117 val MAP@10=0.2389
+6180.5s 187 06:44:03 | DSET2-s42 | epoch 12: loss=0.2117 val MAP@10=0.2389
+6180.5s 188 INFO:DSET2-s42:epoch 12: loss=0.2117 val MAP@10=0.2389
+6180.5s 189 
+6180.5s 190 INFO:DSET2-s42:epoch 12: loss=0.2117 val MAP@10=0.2389
+6292.6s 191 INFO:DSET2-s42:TEST MAP@10=0.2125  (97.9 min)
+6292.6s 192 06:45:56 | DSET2-s42 | TEST MAP@10=0.2125  (97.9 min)
+6292.8s 193 06:45:56 | DSET2-s42 | TEST MAP@10=0.2125  (97.9 min)
+6292.8s 194 INFO:DSET2-s42:TEST MAP@10=0.2125  (97.9 min)
+6292.8s 195 
+6292.8s 196 INFO:DSET2-s42:TEST MAP@10=0.2125  (97.9 min)
+6296.0s 197 >> python -m dset.train --config config_fast.yaml --seed 123 --modalities SCT --backbone allenai/specter2_base --run_name DSET2 --max_epochs 12 --modality_dropout 0.3 --save_ckpt
+6305.0s 198 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+6305.0s 199 I0000 00:00:1796366768.453192     154 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+6305.2s 200 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+6305.2s 201 I0000 00:00:1796366768.453192     154 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+6305.2s 202 
+6305.2s 203 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+6305.2s 204 I0000 00:00:1796366768.453192     154 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+6307.4s 205 06:46:10 | DSET2-s123 | max_epochs=12 modality_dropout=0.3 backbone=allenai/specter2_base
+6307.4s 206 06:46:10 | DSET2-s123 | mods=SCT N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+6307.4s 207 INFO:DSET2-s123:max_epochs=12 modality_dropout=0.3 backbone=allenai/specter2_base
+6307.4s 208 INFO:DSET2-s123:mods=SCT N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+6307.6s 209 06:46:10 | DSET2-s123 | max_epochs=12 modality_dropout=0.3 backbone=allenai/specter2_base
+6307.6s 210 06:46:10 | DSET2-s123 | mods=SCT N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+6307.6s 211 INFO:DSET2-s123:max_epochs=12 modality_dropout=0.3 backbone=allenai/specter2_base
+6307.6s 212 INFO:DSET2-s123:mods=SCT N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+6307.6s 213 
+6307.6s 214 INFO:DSET2-s123:max_epochs=12 modality_dropout=0.3 backbone=allenai/specter2_base
+6307.6s 215 INFO:DSET2-s123:mods=SCT N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+6844.2s 216 INFO:DSET2-s123:epoch 1: loss=0.3204 val MAP@10=0.1701
+6844.2s 217 06:55:07 | DSET2-s123 | epoch 1: loss=0.3204 val MAP@10=0.1701
+6844.4s 218 06:55:07 | DSET2-s123 | epoch 1: loss=0.3204 val MAP@10=0.1701
+6844.4s 219 INFO:DSET2-s123:epoch 1: loss=0.3204 val MAP@10=0.1701
+6844.4s 220 
+6844.4s 221 INFO:DSET2-s123:epoch 1: loss=0.3204 val MAP@10=0.1701
+7267.5s 222 INFO:DSET2-s123:epoch 2: loss=0.2780 val MAP@10=0.1898
+7267.5s 223 07:02:10 | DSET2-s123 | epoch 2: loss=0.2780 val MAP@10=0.1898
+7267.7s 224 07:02:10 | DSET2-s123 | epoch 2: loss=0.2780 val MAP@10=0.1898
+7267.7s 225 INFO:DSET2-s123:epoch 2: loss=0.2780 val MAP@10=0.1898
+7267.7s 226 
+7267.7s 227 INFO:DSET2-s123:epoch 2: loss=0.2780 val MAP@10=0.1898
+7801.2s 228 07:11:04 | DSET2-s123 | epoch 3: loss=0.2641 val MAP@10=0.2059
+7801.2s 229 INFO:DSET2-s123:epoch 3: loss=0.2641 val MAP@10=0.2059
+7801.4s 230 07:11:04 | DSET2-s123 | epoch 3: loss=0.2641 val MAP@10=0.2059
+7801.4s 231 INFO:DSET2-s123:epoch 3: loss=0.2641 val MAP@10=0.2059
+7801.4s 232 
+7801.4s 233 INFO:DSET2-s123:epoch 3: loss=0.2641 val MAP@10=0.2059
+8223.9s 234 07:18:07 | DSET2-s123 | epoch 4: loss=0.2503 val MAP@10=0.2118
+8223.9s 235 INFO:DSET2-s123:epoch 4: loss=0.2503 val MAP@10=0.2118
+8224.1s 236 07:18:07 | DSET2-s123 | epoch 4: loss=0.2503 val MAP@10=0.2118
+8224.1s 237 INFO:DSET2-s123:epoch 4: loss=0.2503 val MAP@10=0.2118
+8224.1s 238 
+8224.1s 239 INFO:DSET2-s123:epoch 4: loss=0.2503 val MAP@10=0.2118
+8757.6s 240 INFO:DSET2-s123:epoch 5: loss=0.2456 val MAP@10=0.2202
+8757.6s 241 07:27:01 | DSET2-s123 | epoch 5: loss=0.2456 val MAP@10=0.2202
+8757.8s 242 07:27:01 | DSET2-s123 | epoch 5: loss=0.2456 val MAP@10=0.2202
+8757.8s 243 INFO:DSET2-s123:epoch 5: loss=0.2456 val MAP@10=0.2202
+8757.8s 244 
+8757.8s 245 INFO:DSET2-s123:epoch 5: loss=0.2456 val MAP@10=0.2202
+9180.3s 246 INFO:DSET2-s123:epoch 6: loss=0.2385 val MAP@10=0.2210
+9180.3s 247 07:34:03 | DSET2-s123 | epoch 6: loss=0.2385 val MAP@10=0.2210
+9180.5s 248 07:34:03 | DSET2-s123 | epoch 6: loss=0.2385 val MAP@10=0.2210
+9180.5s 249 INFO:DSET2-s123:epoch 6: loss=0.2385 val MAP@10=0.2210
+9180.5s 250 
+9180.5s 251 INFO:DSET2-s123:epoch 6: loss=0.2385 val MAP@10=0.2210
+9713.9s 252 INFO:DSET2-s123:epoch 7: loss=0.2339 val MAP@10=0.2206
+9713.9s 253 07:42:57 | DSET2-s123 | epoch 7: loss=0.2339 val MAP@10=0.2206
+9714.1s 254 07:42:57 | DSET2-s123 | epoch 7: loss=0.2339 val MAP@10=0.2206
+9714.1s 255 INFO:DSET2-s123:epoch 7: loss=0.2339 val MAP@10=0.2206
+9714.1s 256 
+9714.1s 257 INFO:DSET2-s123:epoch 7: loss=0.2339 val MAP@10=0.2206
+10136.3s 258 INFO:DSET2-s123:epoch 8: loss=0.2278 val MAP@10=0.2184
+10136.3s 259 07:49:59 | DSET2-s123 | epoch 8: loss=0.2278 val MAP@10=0.2184
+10136.5s 260 07:49:59 | DSET2-s123 | epoch 8: loss=0.2278 val MAP@10=0.2184
+10136.5s 261 INFO:DSET2-s123:epoch 8: loss=0.2278 val MAP@10=0.2184
+10136.5s 262 
+10136.5s 263 INFO:DSET2-s123:epoch 8: loss=0.2278 val MAP@10=0.2184
+10670.3s 264 07:58:53 | DSET2-s123 | epoch 9: loss=0.2276 val MAP@10=0.2190
+10670.3s 265 07:58:53 | DSET2-s123 | early stopping
+10670.3s 266 INFO:DSET2-s123:epoch 9: loss=0.2276 val MAP@10=0.2190
+10670.3s 267 INFO:DSET2-s123:early stopping
+10670.5s 268 07:58:53 | DSET2-s123 | epoch 9: loss=0.2276 val MAP@10=0.2190
+10670.5s 269 07:58:53 | DSET2-s123 | early stopping
+10670.5s 270 INFO:DSET2-s123:epoch 9: loss=0.2276 val MAP@10=0.2190
+10670.5s 271 INFO:DSET2-s123:early stopping
+10670.5s 272 
+10670.5s 273 INFO:DSET2-s123:epoch 9: loss=0.2276 val MAP@10=0.2190
+10670.5s 274 INFO:DSET2-s123:early stopping
+10782.6s 275 INFO:DSET2-s123:TEST MAP@10=0.2045  (74.7 min)
+10782.6s 276 08:00:46 | DSET2-s123 | TEST MAP@10=0.2045  (74.7 min)
+10782.9s 277 08:00:46 | DSET2-s123 | TEST MAP@10=0.2045  (74.7 min)
+10782.9s 278 INFO:DSET2-s123:TEST MAP@10=0.2045  (74.7 min)
+10782.9s 279 
+10782.9s 280 INFO:DSET2-s123:TEST MAP@10=0.2045  (74.7 min)
+10784.9s 281 >> python -m dset.train --config config_fast.yaml --seed 456 --modalities SCT --backbone allenai/specter2_base --run_name DSET2 --max_epochs 12 --modality_dropout 0.3 --save_ckpt
+10793.7s 282 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+10793.7s 283 I0000 00:00:1796371257.215647     178 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+10793.9s 284 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+10793.9s 285 I0000 00:00:1796371257.215647     178 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+10793.9s 286 
+10793.9s 287 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+10793.9s 288 I0000 00:00:1796371257.215647     178 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+10796.1s 289 08:00:59 | DSET2-s456 | max_epochs=12 modality_dropout=0.3 backbone=allenai/specter2_base
+10796.1s 290 INFO:DSET2-s456:max_epochs=12 modality_dropout=0.3 backbone=allenai/specter2_base
+10796.1s 291 INFO:DSET2-s456:mods=SCT N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+10796.1s 292 08:00:59 | DSET2-s456 | mods=SCT N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+10796.3s 293 08:00:59 | DSET2-s456 | max_epochs=12 modality_dropout=0.3 backbone=allenai/specter2_base
+10796.3s 294 08:00:59 | DSET2-s456 | mods=SCT N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+10796.4s 295 INFO:DSET2-s456:max_epochs=12 modality_dropout=0.3 backbone=allenai/specter2_base
+10796.4s 296 INFO:DSET2-s456:mods=SCT N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+10796.4s 297 
+10796.4s 298 INFO:DSET2-s456:max_epochs=12 modality_dropout=0.3 backbone=allenai/specter2_base
+10796.4s 299 INFO:DSET2-s456:mods=SCT N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+11333.2s 300 08:09:56 | DSET2-s456 | epoch 1: loss=0.3203 val MAP@10=0.1931
+11333.2s 301 INFO:DSET2-s456:epoch 1: loss=0.3203 val MAP@10=0.1931
+11333.4s 302 08:09:56 | DSET2-s456 | epoch 1: loss=0.3203 val MAP@10=0.1931
+11333.4s 303 INFO:DSET2-s456:epoch 1: loss=0.3203 val MAP@10=0.1931
+11333.4s 304 
+11333.4s 305 INFO:DSET2-s456:epoch 1: loss=0.3203 val MAP@10=0.1931
+11756.2s 306 08:16:59 | DSET2-s456 | epoch 2: loss=0.2812 val MAP@10=0.1907
+11756.2s 307 INFO:DSET2-s456:epoch 2: loss=0.2812 val MAP@10=0.1907
+11756.4s 308 08:16:59 | DSET2-s456 | epoch 2: loss=0.2812 val MAP@10=0.1907
+11756.4s 309 INFO:DSET2-s456:epoch 2: loss=0.2812 val MAP@10=0.1907
+11756.4s 310 
+11756.4s 311 INFO:DSET2-s456:epoch 2: loss=0.2812 val MAP@10=0.1907
+12289.9s 312 INFO:DSET2-s456:epoch 3: loss=0.2673 val MAP@10=0.1996
+12289.9s 313 08:25:53 | DSET2-s456 | epoch 3: loss=0.2673 val MAP@10=0.1996
+12290.1s 314 08:25:53 | DSET2-s456 | epoch 3: loss=0.2673 val MAP@10=0.1996
+12290.2s 315 INFO:DSET2-s456:epoch 3: loss=0.2673 val MAP@10=0.1996
+12290.2s 316 
+12290.2s 317 INFO:DSET2-s456:epoch 3: loss=0.2673 val MAP@10=0.1996
+12713.4s 318 08:32:56 | DSET2-s456 | epoch 4: loss=0.2580 val MAP@10=0.2072
+12713.4s 319 INFO:DSET2-s456:epoch 4: loss=0.2580 val MAP@10=0.2072
+12713.6s 320 08:32:56 | DSET2-s456 | epoch 4: loss=0.2580 val MAP@10=0.2072
+12713.6s 321 INFO:DSET2-s456:epoch 4: loss=0.2580 val MAP@10=0.2072
+12713.6s 322 
+12713.6s 323 INFO:DSET2-s456:epoch 4: loss=0.2580 val MAP@10=0.2072
+13247.6s 324 INFO:DSET2-s456:epoch 5: loss=0.2478 val MAP@10=0.2152
+13247.6s 325 08:41:51 | DSET2-s456 | epoch 5: loss=0.2478 val MAP@10=0.2152
+13247.8s 326 08:41:51 | DSET2-s456 | epoch 5: loss=0.2478 val MAP@10=0.2152
+13247.8s 327 INFO:DSET2-s456:epoch 5: loss=0.2478 val MAP@10=0.2152
+13247.8s 328 
+13247.8s 329 INFO:DSET2-s456:epoch 5: loss=0.2478 val MAP@10=0.2152
+13669.7s 330 08:48:53 | DSET2-s456 | epoch 6: loss=0.2399 val MAP@10=0.2154
+13669.7s 331 INFO:DSET2-s456:epoch 6: loss=0.2399 val MAP@10=0.2154
+13669.9s 332 08:48:53 | DSET2-s456 | epoch 6: loss=0.2399 val MAP@10=0.2154
+13669.9s 333 INFO:DSET2-s456:epoch 6: loss=0.2399 val MAP@10=0.2154
+13669.9s 334 
+13669.9s 335 INFO:DSET2-s456:epoch 6: loss=0.2399 val MAP@10=0.2154
+14203.0s 336 INFO:DSET2-s456:epoch 7: loss=0.2358 val MAP@10=0.2148
+14203.0s 337 08:57:46 | DSET2-s456 | epoch 7: loss=0.2358 val MAP@10=0.2148
+14203.2s 338 08:57:46 | DSET2-s456 | epoch 7: loss=0.2358 val MAP@10=0.2148
+14203.2s 339 INFO:DSET2-s456:epoch 7: loss=0.2358 val MAP@10=0.2148
+14203.2s 340 
+14203.2s 341 INFO:DSET2-s456:epoch 7: loss=0.2358 val MAP@10=0.2148
+14625.6s 342 09:04:49 | DSET2-s456 | epoch 8: loss=0.2325 val MAP@10=0.2307
+14625.6s 343 INFO:DSET2-s456:epoch 8: loss=0.2325 val MAP@10=0.2307
+14625.8s 344 09:04:49 | DSET2-s456 | epoch 8: loss=0.2325 val MAP@10=0.2307
+14625.8s 345 INFO:DSET2-s456:epoch 8: loss=0.2325 val MAP@10=0.2307
+14625.8s 346 
+14625.8s 347 INFO:DSET2-s456:epoch 8: loss=0.2325 val MAP@10=0.2307
+15158.3s 348 INFO:DSET2-s456:epoch 9: loss=0.2251 val MAP@10=0.2272
+15158.3s 349 09:13:41 | DSET2-s456 | epoch 9: loss=0.2251 val MAP@10=0.2272
+15158.5s 350 09:13:41 | DSET2-s456 | epoch 9: loss=0.2251 val MAP@10=0.2272
+15158.5s 351 INFO:DSET2-s456:epoch 9: loss=0.2251 val MAP@10=0.2272
+15158.5s 352 
+15158.5s 353 INFO:DSET2-s456:epoch 9: loss=0.2251 val MAP@10=0.2272
+15579.6s 354 INFO:DSET2-s456:epoch 10: loss=0.2220 val MAP@10=0.2294
+15579.6s 355 09:20:43 | DSET2-s456 | epoch 10: loss=0.2220 val MAP@10=0.2294
+15579.8s 356 09:20:43 | DSET2-s456 | epoch 10: loss=0.2220 val MAP@10=0.2294
+15579.8s 357 INFO:DSET2-s456:epoch 10: loss=0.2220 val MAP@10=0.2294
+15579.8s 358 
+15579.8s 359 INFO:DSET2-s456:epoch 10: loss=0.2220 val MAP@10=0.2294
+16111.8s 360 INFO:DSET2-s456:epoch 11: loss=0.2185 val MAP@10=0.2336
+16111.8s 361 09:29:35 | DSET2-s456 | epoch 11: loss=0.2185 val MAP@10=0.2336
+16112.1s 362 09:29:35 | DSET2-s456 | epoch 11: loss=0.2185 val MAP@10=0.2336
+16112.1s 363 INFO:DSET2-s456:epoch 11: loss=0.2185 val MAP@10=0.2336
+16112.1s 364 
+16112.1s 365 INFO:DSET2-s456:epoch 11: loss=0.2185 val MAP@10=0.2336
+16533.1s 366 09:36:36 | DSET2-s456 | epoch 12: loss=0.2168 val MAP@10=0.2366
+16533.1s 367 INFO:DSET2-s456:epoch 12: loss=0.2168 val MAP@10=0.2366
+16533.3s 368 09:36:36 | DSET2-s456 | epoch 12: loss=0.2168 val MAP@10=0.2366
+16533.3s 369 INFO:DSET2-s456:epoch 12: loss=0.2168 val MAP@10=0.2366
+16533.3s 370 
+16533.3s 371 INFO:DSET2-s456:epoch 12: loss=0.2168 val MAP@10=0.2366
+16645.3s 372 09:38:28 | DSET2-s456 | TEST MAP@10=0.2151  (97.6 min)
+16645.3s 373 INFO:DSET2-s456:TEST MAP@10=0.2151  (97.6 min)
+16645.5s 374 09:38:28 | DSET2-s456 | TEST MAP@10=0.2151  (97.6 min)
+16645.5s 375 INFO:DSET2-s456:TEST MAP@10=0.2151  (97.6 min)
+16645.5s 376 
+16645.5s 377 INFO:DSET2-s456:TEST MAP@10=0.2151  (97.6 min)
+16647.6s 378 >> python -m dset.train --config config_fast.yaml --seed 42 --modalities S --backbone allenai/specter2_base --run_name SPECTER2-FT
+16656.5s 379 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+16656.5s 380 I0000 00:00:1796377119.998197     202 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+16656.7s 381 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+16656.7s 382 I0000 00:00:1796377119.998197     202 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+16656.7s 383 
+16656.7s 384 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+16656.7s 385 I0000 00:00:1796377119.998197     202 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+16658.9s 386 09:38:42 | SPECTER2-FT-s42 | max_epochs=8 modality_dropout=0.0 backbone=allenai/specter2_base
+16658.9s 387 09:38:42 | SPECTER2-FT-s42 | mods=S N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+16658.9s 388 INFO:SPECTER2-FT-s42:max_epochs=8 modality_dropout=0.0 backbone=allenai/specter2_base
+16658.9s 389 INFO:SPECTER2-FT-s42:mods=S N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+16659.1s 390 09:38:42 | SPECTER2-FT-s42 | max_epochs=8 modality_dropout=0.0 backbone=allenai/specter2_base
+16659.1s 391 09:38:42 | SPECTER2-FT-s42 | mods=S N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+16659.1s 392 INFO:SPECTER2-FT-s42:max_epochs=8 modality_dropout=0.0 backbone=allenai/specter2_base
+16659.1s 393 INFO:SPECTER2-FT-s42:mods=S N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+16659.1s 394 
+16659.1s 395 INFO:SPECTER2-FT-s42:max_epochs=8 modality_dropout=0.0 backbone=allenai/specter2_base
+16659.1s 396 INFO:SPECTER2-FT-s42:mods=S N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+17069.8s 397 09:45:33 | SPECTER2-FT-s42 | epoch 1: loss=0.4051 val MAP@10=0.1417
+17069.8s 398 INFO:SPECTER2-FT-s42:epoch 1: loss=0.4051 val MAP@10=0.1417
+17070.0s 399 09:45:33 | SPECTER2-FT-s42 | epoch 1: loss=0.4051 val MAP@10=0.1417
+17070.0s 400 INFO:SPECTER2-FT-s42:epoch 1: loss=0.4051 val MAP@10=0.1417
+17070.0s 401 
+17070.0s 402 INFO:SPECTER2-FT-s42:epoch 1: loss=0.4051 val MAP@10=0.1417
+17479.8s 403 09:52:23 | SPECTER2-FT-s42 | epoch 2: loss=0.3636 val MAP@10=0.1429
+17479.8s 404 INFO:SPECTER2-FT-s42:epoch 2: loss=0.3636 val MAP@10=0.1429
+17480.0s 405 09:52:23 | SPECTER2-FT-s42 | epoch 2: loss=0.3636 val MAP@10=0.1429
+17480.0s 406 INFO:SPECTER2-FT-s42:epoch 2: loss=0.3636 val MAP@10=0.1429
+17480.0s 407 
+17480.0s 408 INFO:SPECTER2-FT-s42:epoch 2: loss=0.3636 val MAP@10=0.1429
+17889.3s 409 09:59:12 | SPECTER2-FT-s42 | epoch 3: loss=0.3384 val MAP@10=0.1334
+17889.3s 410 INFO:SPECTER2-FT-s42:epoch 3: loss=0.3384 val MAP@10=0.1334
+17889.5s 411 09:59:12 | SPECTER2-FT-s42 | epoch 3: loss=0.3384 val MAP@10=0.1334
+17889.5s 412 INFO:SPECTER2-FT-s42:epoch 3: loss=0.3384 val MAP@10=0.1334
+17889.5s 413 
+17889.5s 414 INFO:SPECTER2-FT-s42:epoch 3: loss=0.3384 val MAP@10=0.1334
+18297.6s 415 INFO:SPECTER2-FT-s42:epoch 4: loss=0.3254 val MAP@10=0.1534
+18297.6s 416 10:06:01 | SPECTER2-FT-s42 | epoch 4: loss=0.3254 val MAP@10=0.1534
+18297.8s 417 10:06:01 | SPECTER2-FT-s42 | epoch 4: loss=0.3254 val MAP@10=0.1534
+18297.8s 418 INFO:SPECTER2-FT-s42:epoch 4: loss=0.3254 val MAP@10=0.1534
+18297.8s 419 
+18297.8s 420 INFO:SPECTER2-FT-s42:epoch 4: loss=0.3254 val MAP@10=0.1534
+18704.1s 421 10:12:47 | SPECTER2-FT-s42 | epoch 5: loss=0.3113 val MAP@10=0.1596
+18704.1s 422 INFO:SPECTER2-FT-s42:epoch 5: loss=0.3113 val MAP@10=0.1596
+18704.3s 423 10:12:47 | SPECTER2-FT-s42 | epoch 5: loss=0.3113 val MAP@10=0.1596
+18704.3s 424 INFO:SPECTER2-FT-s42:epoch 5: loss=0.3113 val MAP@10=0.1596
+18704.3s 425 
+18704.3s 426 INFO:SPECTER2-FT-s42:epoch 5: loss=0.3113 val MAP@10=0.1596
+19109.3s 427 INFO:SPECTER2-FT-s42:epoch 6: loss=0.2989 val MAP@10=0.1573
+19109.3s 428 10:19:32 | SPECTER2-FT-s42 | epoch 6: loss=0.2989 val MAP@10=0.1573
+19109.5s 429 10:19:32 | SPECTER2-FT-s42 | epoch 6: loss=0.2989 val MAP@10=0.1573
+19109.5s 430 INFO:SPECTER2-FT-s42:epoch 6: loss=0.2989 val MAP@10=0.1573
+19109.5s 431 
+19109.5s 432 INFO:SPECTER2-FT-s42:epoch 6: loss=0.2989 val MAP@10=0.1573
+19503.1s 433 INFO:SPECTER2-FT-s42:epoch 7: loss=0.2918 val MAP@10=0.1563
+19503.1s 434 10:26:06 | SPECTER2-FT-s42 | epoch 7: loss=0.2918 val MAP@10=0.1563
+19503.3s 435 10:26:06 | SPECTER2-FT-s42 | epoch 7: loss=0.2918 val MAP@10=0.1563
+19503.3s 436 INFO:SPECTER2-FT-s42:epoch 7: loss=0.2918 val MAP@10=0.1563
+19503.3s 437 
+19503.3s 438 INFO:SPECTER2-FT-s42:epoch 7: loss=0.2918 val MAP@10=0.1563
+19895.1s 439 10:32:38 | SPECTER2-FT-s42 | epoch 8: loss=0.2836 val MAP@10=0.1561
+19895.1s 440 INFO:SPECTER2-FT-s42:epoch 8: loss=0.2836 val MAP@10=0.1561
+19895.1s 441 INFO:SPECTER2-FT-s42:early stopping
+19895.1s 442 10:32:38 | SPECTER2-FT-s42 | early stopping
+19895.3s 443 10:32:38 | SPECTER2-FT-s42 | epoch 8: loss=0.2836 val MAP@10=0.1561
+19895.3s 444 10:32:38 | SPECTER2-FT-s42 | early stopping
+19895.3s 445 INFO:SPECTER2-FT-s42:epoch 8: loss=0.2836 val MAP@10=0.1561
+19895.3s 446 INFO:SPECTER2-FT-s42:early stopping
+19895.3s 447 
+19895.3s 448 INFO:SPECTER2-FT-s42:epoch 8: loss=0.2836 val MAP@10=0.1561
+19895.3s 449 INFO:SPECTER2-FT-s42:early stopping
+20007.0s 450 INFO:SPECTER2-FT-s42:TEST MAP@10=0.1581  (55.9 min)
+20007.0s 451 10:34:30 | SPECTER2-FT-s42 | TEST MAP@10=0.1581  (55.9 min)
+20007.2s 452 10:34:30 | SPECTER2-FT-s42 | TEST MAP@10=0.1581  (55.9 min)
+20007.2s 453 INFO:SPECTER2-FT-s42:TEST MAP@10=0.1581  (55.9 min)
+20007.2s 454 
+20007.2s 455 INFO:SPECTER2-FT-s42:TEST MAP@10=0.1581  (55.9 min)
+20009.5s 456 >> python -m dset.train --config config_fast.yaml --seed 123 --modalities S --backbone allenai/specter2_base --run_name SPECTER2-FT
+20018.8s 457 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+20018.8s 458 I0000 00:00:1796380482.289314     226 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+20019.0s 459 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+20019.0s 460 I0000 00:00:1796380482.289314     226 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+20019.0s 461 
+20019.0s 462 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+20019.0s 463 I0000 00:00:1796380482.289314     226 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+20021.2s 464 INFO:SPECTER2-FT-s123:max_epochs=8 modality_dropout=0.0 backbone=allenai/specter2_base
+20021.2s 465 10:34:44 | SPECTER2-FT-s123 | max_epochs=8 modality_dropout=0.0 backbone=allenai/specter2_base
+20021.2s 466 10:34:44 | SPECTER2-FT-s123 | mods=S N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+20021.2s 467 INFO:SPECTER2-FT-s123:mods=S N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+20021.4s 468 10:34:44 | SPECTER2-FT-s123 | max_epochs=8 modality_dropout=0.0 backbone=allenai/specter2_base
+20021.4s 469 10:34:44 | SPECTER2-FT-s123 | mods=S N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+20021.4s 470 INFO:SPECTER2-FT-s123:max_epochs=8 modality_dropout=0.0 backbone=allenai/specter2_base
+20021.4s 471 INFO:SPECTER2-FT-s123:mods=S N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+20021.4s 472 
+20021.4s 473 INFO:SPECTER2-FT-s123:max_epochs=8 modality_dropout=0.0 backbone=allenai/specter2_base
+20021.4s 474 INFO:SPECTER2-FT-s123:mods=S N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+20433.5s 475 10:41:36 | SPECTER2-FT-s123 | epoch 1: loss=0.4072 val MAP@10=0.1313
+20433.5s 476 INFO:SPECTER2-FT-s123:epoch 1: loss=0.4072 val MAP@10=0.1313
+20433.7s 477 10:41:36 | SPECTER2-FT-s123 | epoch 1: loss=0.4072 val MAP@10=0.1313
+20433.7s 478 INFO:SPECTER2-FT-s123:epoch 1: loss=0.4072 val MAP@10=0.1313
+20433.7s 479 
+20433.7s 480 INFO:SPECTER2-FT-s123:epoch 1: loss=0.4072 val MAP@10=0.1313
+20842.5s 481 INFO:SPECTER2-FT-s123:epoch 2: loss=0.3589 val MAP@10=0.1454
+20842.5s 482 10:48:25 | SPECTER2-FT-s123 | epoch 2: loss=0.3589 val MAP@10=0.1454
+20842.7s 483 10:48:25 | SPECTER2-FT-s123 | epoch 2: loss=0.3589 val MAP@10=0.1454
+20842.7s 484 INFO:SPECTER2-FT-s123:epoch 2: loss=0.3589 val MAP@10=0.1454
+20842.7s 485 
+20842.7s 486 INFO:SPECTER2-FT-s123:epoch 2: loss=0.3589 val MAP@10=0.1454
+21251.2s 487 10:55:14 | SPECTER2-FT-s123 | epoch 3: loss=0.3393 val MAP@10=0.1521
+21251.2s 488 INFO:SPECTER2-FT-s123:epoch 3: loss=0.3393 val MAP@10=0.1521
+21251.4s 489 10:55:14 | SPECTER2-FT-s123 | epoch 3: loss=0.3393 val MAP@10=0.1521
+21251.4s 490 INFO:SPECTER2-FT-s123:epoch 3: loss=0.3393 val MAP@10=0.1521
+21251.4s 491 
+21251.4s 492 INFO:SPECTER2-FT-s123:epoch 3: loss=0.3393 val MAP@10=0.1521
+21660.0s 493 11:02:03 | SPECTER2-FT-s123 | epoch 4: loss=0.3235 val MAP@10=0.1566
+21660.0s 494 INFO:SPECTER2-FT-s123:epoch 4: loss=0.3235 val MAP@10=0.1566
+21660.2s 495 INFO:SPECTER2-FT-s123:epoch 4: loss=0.3235 val MAP@10=0.1566
+21660.2s 496 
+21660.2s 497 INFO:SPECTER2-FT-s123:epoch 4: loss=0.3235 val MAP@10=0.1566
+21660.2s 498 11:02:03 | SPECTER2-FT-s123 | epoch 4: loss=0.3235 val MAP@10=0.1566
+22068.9s 499 INFO:SPECTER2-FT-s123:epoch 5: loss=0.3075 val MAP@10=0.1499
+22068.9s 500 11:08:52 | SPECTER2-FT-s123 | epoch 5: loss=0.3075 val MAP@10=0.1499
+22069.1s 501 11:08:52 | SPECTER2-FT-s123 | epoch 5: loss=0.3075 val MAP@10=0.1499
+22069.1s 502 INFO:SPECTER2-FT-s123:epoch 5: loss=0.3075 val MAP@10=0.1499
+22069.1s 503 
+22069.1s 504 INFO:SPECTER2-FT-s123:epoch 5: loss=0.3075 val MAP@10=0.1499
+22475.3s 505 INFO:SPECTER2-FT-s123:epoch 6: loss=0.2992 val MAP@10=0.1553
+22475.3s 506 11:15:38 | SPECTER2-FT-s123 | epoch 6: loss=0.2992 val MAP@10=0.1553
+22475.5s 507 11:15:38 | SPECTER2-FT-s123 | epoch 6: loss=0.2992 val MAP@10=0.1553
+22475.5s 508 INFO:SPECTER2-FT-s123:epoch 6: loss=0.2992 val MAP@10=0.1553
+22475.5s 509 
+22475.5s 510 INFO:SPECTER2-FT-s123:epoch 6: loss=0.2992 val MAP@10=0.1553
+22875.4s 511 INFO:SPECTER2-FT-s123:epoch 7: loss=0.2860 val MAP@10=0.1612
+22875.4s 512 11:22:18 | SPECTER2-FT-s123 | epoch 7: loss=0.2860 val MAP@10=0.1612
+22875.6s 513 11:22:18 | SPECTER2-FT-s123 | epoch 7: loss=0.2860 val MAP@10=0.1612
+22875.6s 514 INFO:SPECTER2-FT-s123:epoch 7: loss=0.2860 val MAP@10=0.1612
+22875.6s 515 
+22875.6s 516 INFO:SPECTER2-FT-s123:epoch 7: loss=0.2860 val MAP@10=0.1612
+23268.6s 517 11:28:52 | SPECTER2-FT-s123 | epoch 8: loss=0.2797 val MAP@10=0.1605
+23268.6s 518 INFO:SPECTER2-FT-s123:epoch 8: loss=0.2797 val MAP@10=0.1605
+23268.8s 519 11:28:52 | SPECTER2-FT-s123 | epoch 8: loss=0.2797 val MAP@10=0.1605
+23268.8s 520 INFO:SPECTER2-FT-s123:epoch 8: loss=0.2797 val MAP@10=0.1605
+23268.8s 521 
+23268.8s 522 INFO:SPECTER2-FT-s123:epoch 8: loss=0.2797 val MAP@10=0.1605
+23380.5s 523 11:30:44 | SPECTER2-FT-s123 | TEST MAP@10=0.1619  (56.1 min)
+23380.5s 524 INFO:SPECTER2-FT-s123:TEST MAP@10=0.1619  (56.1 min)
+23380.7s 525 11:30:44 | SPECTER2-FT-s123 | TEST MAP@10=0.1619  (56.1 min)
+23380.7s 526 INFO:SPECTER2-FT-s123:TEST MAP@10=0.1619  (56.1 min)
+23380.7s 527 
+23380.7s 528 INFO:SPECTER2-FT-s123:TEST MAP@10=0.1619  (56.1 min)
+23382.8s 529 >> python -m dset.train --config config_fast.yaml --seed 456 --modalities S --backbone allenai/specter2_base --run_name SPECTER2-FT
+23391.7s 530 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+23391.7s 531 I0000 00:00:1796383855.223364     250 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+23391.9s 532 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+23391.9s 533 I0000 00:00:1796383855.223364     250 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+23391.9s 534 
+23391.9s 535 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+23391.9s 536 I0000 00:00:1796383855.223364     250 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+23394.1s 537 INFO:SPECTER2-FT-s456:max_epochs=8 modality_dropout=0.0 backbone=allenai/specter2_base
+23394.1s 538 11:30:57 | SPECTER2-FT-s456 | max_epochs=8 modality_dropout=0.0 backbone=allenai/specter2_base
+23394.1s 539 11:30:57 | SPECTER2-FT-s456 | mods=S N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+23394.1s 540 INFO:SPECTER2-FT-s456:mods=S N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+23394.3s 541 11:30:57 | SPECTER2-FT-s456 | max_epochs=8 modality_dropout=0.0 backbone=allenai/specter2_base
+23394.3s 542 11:30:57 | SPECTER2-FT-s456 | mods=S N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+23394.3s 543 INFO:SPECTER2-FT-s456:max_epochs=8 modality_dropout=0.0 backbone=allenai/specter2_base
+23394.3s 544 INFO:SPECTER2-FT-s456:mods=S N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+23394.3s 545 
+23394.3s 546 INFO:SPECTER2-FT-s456:max_epochs=8 modality_dropout=0.0 backbone=allenai/specter2_base
+23394.3s 547 INFO:SPECTER2-FT-s456:mods=S N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+23806.3s 548 INFO:SPECTER2-FT-s456:epoch 1: loss=0.4049 val MAP@10=0.1408
+23806.3s 549 11:37:49 | SPECTER2-FT-s456 | epoch 1: loss=0.4049 val MAP@10=0.1408
+23806.5s 550 11:37:49 | SPECTER2-FT-s456 | epoch 1: loss=0.4049 val MAP@10=0.1408
+23806.5s 551 INFO:SPECTER2-FT-s456:epoch 1: loss=0.4049 val MAP@10=0.1408
+23806.5s 552 
+23806.5s 553 INFO:SPECTER2-FT-s456:epoch 1: loss=0.4049 val MAP@10=0.1408
+24215.1s 554 11:44:38 | SPECTER2-FT-s456 | epoch 2: loss=0.3622 val MAP@10=0.1342
+24215.1s 555 INFO:SPECTER2-FT-s456:epoch 2: loss=0.3622 val MAP@10=0.1342
+24215.3s 556 11:44:38 | SPECTER2-FT-s456 | epoch 2: loss=0.3622 val MAP@10=0.1342
+24215.3s 557 INFO:SPECTER2-FT-s456:epoch 2: loss=0.3622 val MAP@10=0.1342
+24215.3s 558 
+24215.3s 559 INFO:SPECTER2-FT-s456:epoch 2: loss=0.3622 val MAP@10=0.1342
+24623.3s 560 11:51:26 | SPECTER2-FT-s456 | epoch 3: loss=0.3430 val MAP@10=0.1304
+24623.3s 561 INFO:SPECTER2-FT-s456:epoch 3: loss=0.3430 val MAP@10=0.1304
+24623.5s 562 11:51:26 | SPECTER2-FT-s456 | epoch 3: loss=0.3430 val MAP@10=0.1304
+24623.5s 563 INFO:SPECTER2-FT-s456:epoch 3: loss=0.3430 val MAP@10=0.1304
+24623.5s 564 
+24623.5s 565 INFO:SPECTER2-FT-s456:epoch 3: loss=0.3430 val MAP@10=0.1304
+25030.9s 566 11:58:14 | SPECTER2-FT-s456 | epoch 4: loss=0.3230 val MAP@10=0.1435
+25030.9s 567 INFO:SPECTER2-FT-s456:epoch 4: loss=0.3230 val MAP@10=0.1435
+25031.1s 568 11:58:14 | SPECTER2-FT-s456 | epoch 4: loss=0.3230 val MAP@10=0.1435
+25031.1s 569 INFO:SPECTER2-FT-s456:epoch 4: loss=0.3230 val MAP@10=0.1435
+25031.1s 570 
+25031.1s 571 INFO:SPECTER2-FT-s456:epoch 4: loss=0.3230 val MAP@10=0.1435
+25438.2s 572 INFO:SPECTER2-FT-s456:epoch 5: loss=0.3065 val MAP@10=0.1475
+25438.2s 573 12:05:01 | SPECTER2-FT-s456 | epoch 5: loss=0.3065 val MAP@10=0.1475
+25438.5s 574 INFO:SPECTER2-FT-s456:epoch 5: loss=0.3065 val MAP@10=0.1475
+25438.5s 575 
+25438.5s 576 INFO:SPECTER2-FT-s456:epoch 5: loss=0.3065 val MAP@10=0.1475
+25438.5s 577 12:05:01 | SPECTER2-FT-s456 | epoch 5: loss=0.3065 val MAP@10=0.1475
+25844.9s 578 12:11:48 | SPECTER2-FT-s456 | epoch 6: loss=0.2989 val MAP@10=0.1438
+25844.9s 579 INFO:SPECTER2-FT-s456:epoch 6: loss=0.2989 val MAP@10=0.1438
+25845.1s 580 12:11:48 | SPECTER2-FT-s456 | epoch 6: loss=0.2989 val MAP@10=0.1438
+25845.1s 581 INFO:SPECTER2-FT-s456:epoch 6: loss=0.2989 val MAP@10=0.1438
+25845.1s 582 
+25845.1s 583 INFO:SPECTER2-FT-s456:epoch 6: loss=0.2989 val MAP@10=0.1438
+26247.5s 584 INFO:SPECTER2-FT-s456:epoch 7: loss=0.2874 val MAP@10=0.1510
+26247.5s 585 12:18:31 | SPECTER2-FT-s456 | epoch 7: loss=0.2874 val MAP@10=0.1510
+26247.7s 586 12:18:31 | SPECTER2-FT-s456 | epoch 7: loss=0.2874 val MAP@10=0.1510
+26247.7s 587 INFO:SPECTER2-FT-s456:epoch 7: loss=0.2874 val MAP@10=0.1510
+26247.7s 588 
+26247.7s 589 INFO:SPECTER2-FT-s456:epoch 7: loss=0.2874 val MAP@10=0.1510
+26640.8s 590 INFO:SPECTER2-FT-s456:epoch 8: loss=0.2785 val MAP@10=0.1535
+26640.8s 591 12:25:04 | SPECTER2-FT-s456 | epoch 8: loss=0.2785 val MAP@10=0.1535
+26641.0s 592 12:25:04 | SPECTER2-FT-s456 | epoch 8: loss=0.2785 val MAP@10=0.1535
+26641.0s 593 INFO:SPECTER2-FT-s456:epoch 8: loss=0.2785 val MAP@10=0.1535
+26641.0s 594 
+26641.0s 595 INFO:SPECTER2-FT-s456:epoch 8: loss=0.2785 val MAP@10=0.1535
+26753.5s 596 INFO:SPECTER2-FT-s456:TEST MAP@10=0.1618  (56.1 min)
+26753.5s 597 12:26:56 | SPECTER2-FT-s456 | TEST MAP@10=0.1618  (56.1 min)
+26753.7s 598 12:26:56 | SPECTER2-FT-s456 | TEST MAP@10=0.1618  (56.1 min)
+26753.7s 599 INFO:SPECTER2-FT-s456:TEST MAP@10=0.1618  (56.1 min)
+26753.7s 600 
+26753.7s 601 INFO:SPECTER2-FT-s456:TEST MAP@10=0.1618  (56.1 min)
+26755.7s 602 >> python -m dset.train --config config_fast.yaml --seed 456 --modalities SC
+26764.7s 603 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+26764.7s 604 I0000 00:00:1796387228.163961     274 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+26764.9s 605 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+26764.9s 606 I0000 00:00:1796387228.163961     274 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+26764.9s 607 
+26764.9s 608 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+26764.9s 609 I0000 00:00:1796387228.163961     274 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+26771.2s 610 12:27:14 | DSET-SC-s456 | max_epochs=8 modality_dropout=0.0 backbone=allenai/scibert_scivocab_uncased
+26771.2s 611 12:27:14 | DSET-SC-s456 | mods=SC N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+26771.2s 612 INFO:DSET-SC-s456:max_epochs=8 modality_dropout=0.0 backbone=allenai/scibert_scivocab_uncased
+26771.2s 613 INFO:DSET-SC-s456:mods=SC N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+26771.4s 614 12:27:14 | DSET-SC-s456 | max_epochs=8 modality_dropout=0.0 backbone=allenai/scibert_scivocab_uncased
+26771.4s 615 12:27:14 | DSET-SC-s456 | mods=SC N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+26771.4s 616 INFO:DSET-SC-s456:max_epochs=8 modality_dropout=0.0 backbone=allenai/scibert_scivocab_uncased
+26771.4s 617 INFO:DSET-SC-s456:mods=SC N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+26771.4s 618 
+26771.4s 619 INFO:DSET-SC-s456:max_epochs=8 modality_dropout=0.0 backbone=allenai/scibert_scivocab_uncased
+26771.4s 620 INFO:DSET-SC-s456:mods=SC N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+27311.8s 621 12:36:15 | DSET-SC-s456 | epoch 1: loss=0.4087 val MAP@10=0.0679
+27311.8s 622 INFO:DSET-SC-s456:epoch 1: loss=0.4087 val MAP@10=0.0679
+27312.0s 623 12:36:15 | DSET-SC-s456 | epoch 1: loss=0.4087 val MAP@10=0.0679
+27312.0s 624 INFO:DSET-SC-s456:epoch 1: loss=0.4087 val MAP@10=0.0679
+27312.0s 625 
+27312.0s 626 INFO:DSET-SC-s456:epoch 1: loss=0.4087 val MAP@10=0.0679
+27735.9s 627 12:43:19 | DSET-SC-s456 | epoch 2: loss=0.3658 val MAP@10=0.0830
+27735.9s 628 INFO:DSET-SC-s456:epoch 2: loss=0.3658 val MAP@10=0.0830
+27736.1s 629 12:43:19 | DSET-SC-s456 | epoch 2: loss=0.3658 val MAP@10=0.0830
+27736.1s 630 INFO:DSET-SC-s456:epoch 2: loss=0.3658 val MAP@10=0.0830
+27736.1s 631 
+27736.1s 632 INFO:DSET-SC-s456:epoch 2: loss=0.3658 val MAP@10=0.0830
+28272.3s 633 12:52:15 | DSET-SC-s456 | epoch 3: loss=0.3573 val MAP@10=0.0879
+28272.3s 634 INFO:DSET-SC-s456:epoch 3: loss=0.3573 val MAP@10=0.0879
+28272.5s 635 12:52:15 | DSET-SC-s456 | epoch 3: loss=0.3573 val MAP@10=0.0879
+28272.5s 636 INFO:DSET-SC-s456:epoch 3: loss=0.3573 val MAP@10=0.0879
+28272.5s 637 
+28272.5s 638 INFO:DSET-SC-s456:epoch 3: loss=0.3573 val MAP@10=0.0879
+28696.8s 639 12:59:20 | DSET-SC-s456 | epoch 4: loss=0.3333 val MAP@10=0.0627
+28696.8s 640 INFO:DSET-SC-s456:epoch 4: loss=0.3333 val MAP@10=0.0627
+28697.0s 641 INFO:DSET-SC-s456:epoch 4: loss=0.3333 val MAP@10=0.0627
+28697.0s 642 
+28697.0s 643 INFO:DSET-SC-s456:epoch 4: loss=0.3333 val MAP@10=0.0627
+28697.0s 644 12:59:20 | DSET-SC-s456 | epoch 4: loss=0.3333 val MAP@10=0.0627
+29231.5s 645 INFO:DSET-SC-s456:epoch 5: loss=0.3406 val MAP@10=0.0673
+29231.5s 646 13:08:14 | DSET-SC-s456 | epoch 5: loss=0.3406 val MAP@10=0.0673
+29231.7s 647 13:08:14 | DSET-SC-s456 | epoch 5: loss=0.3406 val MAP@10=0.0673
+29231.7s 648 INFO:DSET-SC-s456:epoch 5: loss=0.3406 val MAP@10=0.0673
+29231.7s 649 
+29231.7s 650 INFO:DSET-SC-s456:epoch 5: loss=0.3406 val MAP@10=0.0673
+29655.2s 651 INFO:DSET-SC-s456:epoch 6: loss=0.3137 val MAP@10=0.0902
+29655.2s 652 13:15:18 | DSET-SC-s456 | epoch 6: loss=0.3137 val MAP@10=0.0902
+29655.4s 653 13:15:18 | DSET-SC-s456 | epoch 6: loss=0.3137 val MAP@10=0.0902
+29655.4s 654 INFO:DSET-SC-s456:epoch 6: loss=0.3137 val MAP@10=0.0902
+29655.4s 655 
+29655.4s 656 INFO:DSET-SC-s456:epoch 6: loss=0.3137 val MAP@10=0.0902
+30191.3s 657 13:24:14 | DSET-SC-s456 | epoch 7: loss=0.3015 val MAP@10=0.0830
+30191.3s 658 INFO:DSET-SC-s456:epoch 7: loss=0.3015 val MAP@10=0.0830
+30191.5s 659 13:24:14 | DSET-SC-s456 | epoch 7: loss=0.3015 val MAP@10=0.0830
+30191.5s 660 INFO:DSET-SC-s456:epoch 7: loss=0.3015 val MAP@10=0.0830
+30191.5s 661 
+30191.5s 662 INFO:DSET-SC-s456:epoch 7: loss=0.3015 val MAP@10=0.0830
+30615.8s 663 INFO:DSET-SC-s456:epoch 8: loss=0.2949 val MAP@10=0.0837
+30615.8s 664 13:31:19 | DSET-SC-s456 | epoch 8: loss=0.2949 val MAP@10=0.0837
+30616.0s 665 13:31:19 | DSET-SC-s456 | epoch 8: loss=0.2949 val MAP@10=0.0837
+30616.0s 666 INFO:DSET-SC-s456:epoch 8: loss=0.2949 val MAP@10=0.0837
+30616.0s 667 
+30616.0s 668 INFO:DSET-SC-s456:epoch 8: loss=0.2949 val MAP@10=0.0837
+30727.8s 669 13:33:11 | DSET-SC-s456 | TEST MAP@10=0.0852  (66.1 min)
+30727.8s 670 INFO:DSET-SC-s456:TEST MAP@10=0.0852  (66.1 min)
+30728.1s 671 13:33:11 | DSET-SC-s456 | TEST MAP@10=0.0852  (66.1 min)
+30728.1s 672 INFO:DSET-SC-s456:TEST MAP@10=0.0852  (66.1 min)
+30728.1s 673 
+30728.1s 674 INFO:DSET-SC-s456:TEST MAP@10=0.0852  (66.1 min)
+30730.1s 675 >> python -m dset.train --config config_fast.yaml --seed 42 --modalities ST
+30739.0s 676 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+30739.0s 677 I0000 00:00:1796391202.434704     330 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+30739.2s 678 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+30739.2s 679 I0000 00:00:1796391202.434704     330 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+30739.2s 680 
+30739.2s 681 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+30739.2s 682 I0000 00:00:1796391202.434704     330 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+30742.0s 683 13:33:25 | DSET-ST-s42 | max_epochs=8 modality_dropout=0.0 backbone=allenai/scibert_scivocab_uncased
+30742.0s 684 INFO:DSET-ST-s42:max_epochs=8 modality_dropout=0.0 backbone=allenai/scibert_scivocab_uncased
+30742.0s 685 13:33:25 | DSET-ST-s42 | mods=ST N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+30742.0s 686 INFO:DSET-ST-s42:mods=ST N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+30742.2s 687 13:33:25 | DSET-ST-s42 | max_epochs=8 modality_dropout=0.0 backbone=allenai/scibert_scivocab_uncased
+30742.2s 688 13:33:25 | DSET-ST-s42 | mods=ST N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+30742.2s 689 INFO:DSET-ST-s42:max_epochs=8 modality_dropout=0.0 backbone=allenai/scibert_scivocab_uncased
+30742.2s 690 INFO:DSET-ST-s42:mods=ST N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+30742.2s 691 
+30742.2s 692 INFO:DSET-ST-s42:max_epochs=8 modality_dropout=0.0 backbone=allenai/scibert_scivocab_uncased
+30742.2s 693 INFO:DSET-ST-s42:mods=ST N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+31149.0s 694 13:40:12 | DSET-ST-s42 | epoch 1: loss=0.2573 val MAP@10=0.2050
+31149.0s 695 INFO:DSET-ST-s42:epoch 1: loss=0.2573 val MAP@10=0.2050
+31149.2s 696 13:40:12 | DSET-ST-s42 | epoch 1: loss=0.2573 val MAP@10=0.2050
+31149.2s 697 INFO:DSET-ST-s42:epoch 1: loss=0.2573 val MAP@10=0.2050
+31149.2s 698 
+31149.2s 699 INFO:DSET-ST-s42:epoch 1: loss=0.2573 val MAP@10=0.2050
+31554.6s 700 13:46:58 | DSET-ST-s42 | epoch 2: loss=0.2103 val MAP@10=0.2040
+31554.6s 701 INFO:DSET-ST-s42:epoch 2: loss=0.2103 val MAP@10=0.2040
+31554.9s 702 13:46:58 | DSET-ST-s42 | epoch 2: loss=0.2103 val MAP@10=0.2040
+31554.9s 703 INFO:DSET-ST-s42:epoch 2: loss=0.2103 val MAP@10=0.2040
+31554.9s 704 
+31554.9s 705 INFO:DSET-ST-s42:epoch 2: loss=0.2103 val MAP@10=0.2040
+31959.8s 706 13:53:43 | DSET-ST-s42 | epoch 3: loss=0.2005 val MAP@10=0.2198
+31959.8s 707 INFO:DSET-ST-s42:epoch 3: loss=0.2005 val MAP@10=0.2198
+31960.0s 708 INFO:DSET-ST-s42:epoch 3: loss=0.2005 val MAP@10=0.2198
+31960.0s 709 
+31960.0s 710 INFO:DSET-ST-s42:epoch 3: loss=0.2005 val MAP@10=0.2198
+31960.0s 711 13:53:43 | DSET-ST-s42 | epoch 3: loss=0.2005 val MAP@10=0.2198
+32364.6s 712 INFO:DSET-ST-s42:epoch 4: loss=0.1951 val MAP@10=0.2050
+32364.6s 713 14:00:28 | DSET-ST-s42 | epoch 4: loss=0.1951 val MAP@10=0.2050
+32364.8s 714 14:00:28 | DSET-ST-s42 | epoch 4: loss=0.1951 val MAP@10=0.2050
+32364.8s 715 INFO:DSET-ST-s42:epoch 4: loss=0.1951 val MAP@10=0.2050
+32364.8s 716 
+32364.8s 717 INFO:DSET-ST-s42:epoch 4: loss=0.1951 val MAP@10=0.2050
+32769.0s 718 14:07:12 | DSET-ST-s42 | epoch 5: loss=0.1907 val MAP@10=0.2165
+32769.0s 719 INFO:DSET-ST-s42:epoch 5: loss=0.1907 val MAP@10=0.2165
+32769.2s 720 14:07:12 | DSET-ST-s42 | epoch 5: loss=0.1907 val MAP@10=0.2165
+32769.2s 721 INFO:DSET-ST-s42:epoch 5: loss=0.1907 val MAP@10=0.2165
+32769.2s 722 
+32769.2s 723 INFO:DSET-ST-s42:epoch 5: loss=0.1907 val MAP@10=0.2165
+33173.6s 724 INFO:DSET-ST-s42:epoch 6: loss=0.1836 val MAP@10=0.2234
+33173.6s 725 14:13:57 | DSET-ST-s42 | epoch 6: loss=0.1836 val MAP@10=0.2234
+33173.8s 726 14:13:57 | DSET-ST-s42 | epoch 6: loss=0.1836 val MAP@10=0.2234
+33173.8s 727 INFO:DSET-ST-s42:epoch 6: loss=0.1836 val MAP@10=0.2234
+33173.8s 728 
+33173.8s 729 INFO:DSET-ST-s42:epoch 6: loss=0.1836 val MAP@10=0.2234
+33577.8s 730 14:20:41 | DSET-ST-s42 | epoch 7: loss=0.1809 val MAP@10=0.2270
+33577.8s 731 INFO:DSET-ST-s42:epoch 7: loss=0.1809 val MAP@10=0.2270
+33578.0s 732 14:20:41 | DSET-ST-s42 | epoch 7: loss=0.1809 val MAP@10=0.2270
+33578.0s 733 INFO:DSET-ST-s42:epoch 7: loss=0.1809 val MAP@10=0.2270
+33578.0s 734 
+33578.0s 735 INFO:DSET-ST-s42:epoch 7: loss=0.1809 val MAP@10=0.2270
+33981.2s 736 INFO:DSET-ST-s42:epoch 8: loss=0.1731 val MAP@10=0.2286
+33981.2s 737 14:27:24 | DSET-ST-s42 | epoch 8: loss=0.1731 val MAP@10=0.2286
+33981.4s 738 14:27:24 | DSET-ST-s42 | epoch 8: loss=0.1731 val MAP@10=0.2286
+33981.4s 739 INFO:DSET-ST-s42:epoch 8: loss=0.1731 val MAP@10=0.2286
+33981.4s 740 
+33981.4s 741 INFO:DSET-ST-s42:epoch 8: loss=0.1731 val MAP@10=0.2286
+34093.2s 742 INFO:DSET-ST-s42:TEST MAP@10=0.2133  (56.0 min)
+34093.2s 743 14:29:16 | DSET-ST-s42 | TEST MAP@10=0.2133  (56.0 min)
+34093.4s 744 14:29:16 | DSET-ST-s42 | TEST MAP@10=0.2133  (56.0 min)
+34093.4s 745 INFO:DSET-ST-s42:TEST MAP@10=0.2133  (56.0 min)
+34093.4s 746 
+34093.4s 747 INFO:DSET-ST-s42:TEST MAP@10=0.2133  (56.0 min)
+34095.4s 748 >> python -m dset.train --config config_fast.yaml --seed 123 --modalities ST
+34104.3s 749 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+34104.3s 750 I0000 00:00:1796394567.729253     354 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+34104.5s 751 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+34104.5s 752 I0000 00:00:1796394567.729253     354 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+34104.5s 753 
+34104.5s 754 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+34104.5s 755 I0000 00:00:1796394567.729253     354 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+34107.3s 756 INFO:DSET-ST-s123:max_epochs=8 modality_dropout=0.0 backbone=allenai/scibert_scivocab_uncased
+34107.3s 757 14:29:30 | DSET-ST-s123 | max_epochs=8 modality_dropout=0.0 backbone=allenai/scibert_scivocab_uncased
+34107.3s 758 INFO:DSET-ST-s123:mods=ST N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+34107.3s 759 14:29:30 | DSET-ST-s123 | mods=ST N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+34107.5s 760 14:29:30 | DSET-ST-s123 | max_epochs=8 modality_dropout=0.0 backbone=allenai/scibert_scivocab_uncased
+34107.5s 761 14:29:30 | DSET-ST-s123 | mods=ST N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+34107.5s 762 INFO:DSET-ST-s123:max_epochs=8 modality_dropout=0.0 backbone=allenai/scibert_scivocab_uncased
+34107.5s 763 INFO:DSET-ST-s123:mods=ST N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+34107.5s 764 
+34107.5s 765 INFO:DSET-ST-s123:max_epochs=8 modality_dropout=0.0 backbone=allenai/scibert_scivocab_uncased
+34107.5s 766 INFO:DSET-ST-s123:mods=ST N=36675 train_queries=20283 pairs/epoch=20283 device=cuda
+34514.6s 767 INFO:DSET-ST-s123:epoch 1: loss=0.2611 val MAP@10=0.1889
+34514.6s 768 14:36:18 | DSET-ST-s123 | epoch 1: loss=0.2611 val MAP@10=0.1889
+34514.9s 769 14:36:18 | DSET-ST-s123 | epoch 1: loss=0.2611 val MAP@10=0.1889
+34514.9s 770 INFO:DSET-ST-s123:epoch 1: loss=0.2611 val MAP@10=0.1889
+34514.9s 771 
+34514.9s 772 INFO:DSET-ST-s123:epoch 1: loss=0.2611 val MAP@10=0.1889
+34920.3s 773 14:43:03 | DSET-ST-s123 | epoch 2: loss=0.2154 val MAP@10=0.2012
+34920.3s 774 INFO:DSET-ST-s123:epoch 2: loss=0.2154 val MAP@10=0.2012
+34920.5s 775 14:43:03 | DSET-ST-s123 | epoch 2: loss=0.2154 val MAP@10=0.2012
+34920.5s 776 INFO:DSET-ST-s123:epoch 2: loss=0.2154 val MAP@10=0.2012
+34920.5s 777 
+34920.5s 778 INFO:DSET-ST-s123:epoch 2: loss=0.2154 val MAP@10=0.2012
+35325.6s 779 14:49:49 | DSET-ST-s123 | epoch 3: loss=0.2053 val MAP@10=0.2178
+35325.6s 780 INFO:DSET-ST-s123:epoch 3: loss=0.2053 val MAP@10=0.2178
+35325.8s 781 14:49:49 | DSET-ST-s123 | epoch 3: loss=0.2053 val MAP@10=0.2178
+35325.8s 782 INFO:DSET-ST-s123:epoch 3: loss=0.2053 val MAP@10=0.2178
+35325.8s 783 
+35325.8s 784 INFO:DSET-ST-s123:epoch 3: loss=0.2053 val MAP@10=0.2178
+35729.9s 785 14:56:33 | DSET-ST-s123 | epoch 4: loss=0.1944 val MAP@10=0.2156
+35729.9s 786 INFO:DSET-ST-s123:epoch 4: loss=0.1944 val MAP@10=0.2156
+35730.1s 787 14:56:33 | DSET-ST-s123 | epoch 4: loss=0.1944 val MAP@10=0.2156
+35730.1s 788 INFO:DSET-ST-s123:epoch 4: loss=0.1944 val MAP@10=0.2156
+35730.1s 789 
+35730.1s 790 INFO:DSET-ST-s123:epoch 4: loss=0.1944 val MAP@10=0.2156
+36134.1s 791 15:03:17 | DSET-ST-s123 | epoch 5: loss=0.1919 val MAP@10=0.2273
+36134.1s 792 INFO:DSET-ST-s123:epoch 5: loss=0.1919 val MAP@10=0.2273
+36134.4s 793 15:03:17 | DSET-ST-s123 | epoch 5: loss=0.1919 val MAP@10=0.2273
+36134.4s 794 INFO:DSET-ST-s123:epoch 5: loss=0.1919 val MAP@10=0.2273
+36134.4s 795 
+36134.4s 796 INFO:DSET-ST-s123:epoch 5: loss=0.1919 val MAP@10=0.2273
+36538.6s 797 15:10:02 | DSET-ST-s123 | epoch 6: loss=0.1844 val MAP@10=0.2347
+36538.6s 798 INFO:DSET-ST-s123:epoch 6: loss=0.1844 val MAP@10=0.2347
+36538.9s 799 15:10:02 | DSET-ST-s123 | epoch 6: loss=0.1844 val MAP@10=0.2347
+36538.9s 800 INFO:DSET-ST-s123:epoch 6: loss=0.1844 val MAP@10=0.2347
+36538.9s 801 
+36538.9s 802 INFO:DSET-ST-s123:epoch 6: loss=0.1844 val MAP@10=0.2347
+36942.6s 803 15:16:46 | DSET-ST-s123 | epoch 7: loss=0.1761 val MAP@10=0.2301
+36942.6s 804 INFO:DSET-ST-s123:epoch 7: loss=0.1761 val MAP@10=0.2301
+36942.8s 805 15:16:46 | DSET-ST-s123 | epoch 7: loss=0.1761 val MAP@10=0.2301
+36942.8s 806 INFO:DSET-ST-s123:epoch 7: loss=0.1761 val MAP@10=0.2301
+36942.8s 807 
+36942.8s 808 INFO:DSET-ST-s123:epoch 7: loss=0.1761 val MAP@10=0.2301
+37346.2s 809 INFO:DSET-ST-s123:epoch 8: loss=0.1757 val MAP@10=0.2329
+37346.2s 810 15:23:29 | DSET-ST-s123 | epoch 8: loss=0.1757 val MAP@10=0.2329
+37346.4s 811 15:23:29 | DSET-ST-s123 | epoch 8: loss=0.1757 val MAP@10=0.2329
+37346.4s 812 INFO:DSET-ST-s123:epoch 8: loss=0.1757 val MAP@10=0.2329
+37346.4s 813 
+37346.4s 814 INFO:DSET-ST-s123:epoch 8: loss=0.1757 val MAP@10=0.2329
+37458.2s 815 INFO:DSET-ST-s123:TEST MAP@10=0.2148  (56.0 min)
+37458.2s 816 15:25:21 | DSET-ST-s123 | TEST MAP@10=0.2148  (56.0 min)
+37458.4s 817 INFO:DSET-ST-s123:TEST MAP@10=0.2148  (56.0 min)
+37458.4s 818 
+37458.4s 819 INFO:DSET-ST-s123:TEST MAP@10=0.2148  (56.0 min)
+37458.4s 820 15:25:21 | DSET-ST-s123 | TEST MAP@10=0.2148  (56.0 min)
+37460.5s 821 skip DSET-ST seed 456: not enough time left (0.9 h)
+37460.5s 822 remaining jobs: [('DSET-ST', 456)]
+37460.9s 823 validation MAP@10  DSET: (np.float64(0.2161861432350718), 3)   DSET2: (np.float64(0.23256471093684383), 3)
+37460.9s 824 main method for the paper: DSET2
+37460.9s 825 >> python -m dset.scidocs --config config_fast.yaml --download
+37466.7s 826 Traceback (most recent call last):
+37466.7s 827 File "<frozen runpy>", line 203, in _run_module_as_main
+37466.7s 828 File "<frozen runpy>", line 88, in _run_code
+37466.7s 829 File "/kaggle/working/dset-pipeline/dset/scidocs.py", line 167, in <module>
+37466.7s 830 main()
+37466.7s 831 ~~~~^^
+37466.7s 832 File "/kaggle/working/dset-pipeline/dset/scidocs.py", line 131, in main
+37466.7s 833 download(a.data_dir)
+37466.7s 834 ~~~~~~~~^^^^^^^^^^^^
+37466.7s 835 File "/kaggle/working/dset-pipeline/dset/scidocs.py", line 42, in download
+37466.7s 836 r.raise_for_status()
+37466.7s 837 ~~~~~~~~~~~~~~~~~~^^
+37466.7s 838 File "/usr/local/lib/python3.13/dist-packages/requests/models.py", line 1167, in raise_for_status
+37466.7s 839 raise HTTPError(http_error_msg, response=self)
+37466.7s 840 requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://ai2-s2-research-public.s3-us-west-2.amazonaws.com/specter/scidocs/data/paper_metadata_view_cite_read.json
+37466.9s 841 Traceback (most recent call last):
+37466.9s 842 File "<frozen runpy>", line 203, in _run_module_as_main
+37466.9s 843 File "<frozen runpy>", line 88, in _run_code
+37466.9s 844 File "/kaggle/working/dset-pipeline/dset/scidocs.py", line 167, in <module>
+37466.9s 845 main()
+37466.9s 846 ~~~~^^
+37466.9s 847 File "/kaggle/working/dset-pipeline/dset/scidocs.py", line 131, in main
+37466.9s 848 download(a.data_dir)
+37466.9s 849 ~~~~~~~~^^^^^^^^^^^^
+37466.9s 850 File "/kaggle/working/dset-pipeline/dset/scidocs.py", line 42, in download
+37466.9s 851 r.raise_for_status()
+37466.9s 852 ~~~~~~~~~~~~~~~~~~^^
+37466.9s 853 File "/usr/local/lib/python3.13/dist-packages/requests/models.py", line 1167, in raise_for_status
+37466.9s 854 raise HTTPError(http_error_msg, response=self)
+37466.9s 855 requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://ai2-s2-research-public.s3-us-west-2.amazonaws.com/specter/scidocs/data/paper_metadata_view_cite_read.json
+37466.9s 856 
+37466.9s 857 Traceback (most recent call last):
+37466.9s 858 File "<frozen runpy>", line 203, in _run_module_as_main
+37466.9s 859 File "<frozen runpy>", line 88, in _run_code
+37466.9s 860 File "/kaggle/working/dset-pipeline/dset/scidocs.py", line 167, in <module>
+37466.9s 861 main()
+37466.9s 862 ~~~~^^
+37466.9s 863 File "/kaggle/working/dset-pipeline/dset/scidocs.py", line 131, in main
+37466.9s 864 download(a.data_dir)
+37466.9s 865 ~~~~~~~~^^^^^^^^^^^^
+37466.9s 866 File "/kaggle/working/dset-pipeline/dset/scidocs.py", line 42, in download
+37466.9s 867 r.raise_for_status()
+37466.9s 868 ~~~~~~~~~~~~~~~~~~^^
+37466.9s 869 File "/usr/local/lib/python3.13/dist-packages/requests/models.py", line 1167, in raise_for_status
+37466.9s 870 raise HTTPError(http_error_msg, response=self)
+37466.9s 871 requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://ai2-s2-research-public.s3-us-west-2.amazonaws.com/specter/scidocs/data/paper_metadata_view_cite_read.json
+37467.9s 872 >> python -m dset.report --config config_fast.yaml
+37469.8s 873 15:25:33 | report | methods=['TF-IDF', 'BM25', 'SPECTER', 'SciNCL', 'SPECTER2', 'SPECTER2-FT', 'DSET2'] reference=SPECTER2
+37470.1s 874 15:25:33 | report | methods=['TF-IDF', 'BM25', 'SPECTER', 'SciNCL', 'SPECTER2', 'SPECTER2-FT', 'DSET2'] reference=SPECTER2
+37474.2s 875 15:25:37 | report | report written to results_fast/report
+37474.4s 876 15:25:37 | report | report written to results_fast/report
+37474.5s 877 >> cd results_fast && rm -f /kaggle/working/dset_report.zip && zip -qr /kaggle/working/dset_report.zip report
+37474.5s 878 Saved dset_report.zip | remaining jobs: [('DSET-ST', 456)]
+37474.5s 879 # DSET results (auto-generated)
+37474.5s 880 
+37474.5s 881 Significance: paired two-sided Wilcoxon on per-query scores (seed-averaged), Holm-Bonferroni corrected; † p<0.05, ‡ p<0.01 vs SPECTER2.
+37474.5s 882 
+37474.5s 883 
+37474.5s 884 ## Precision@k
+37474.5s 885 
+37474.5s 886 | Method | k=5 | k=10 | k=15 | k=20 | k=25 | k=30 |
+37474.5s 887 |---|---|---|---|---|---|---|
+37474.5s 888 | TF-IDF | 0.161 | 0.113 | 0.091 | 0.078 | 0.069 | 0.063 |
+37474.5s 889 | BM25 | 0.165 | 0.114 | 0.092 | 0.077 | 0.067 | 0.060 |
+37474.5s 890 | SPECTER | 0.192 | 0.146 | 0.125 | 0.111 | 0.101 | 0.094 |
+37474.5s 891 | SciNCL | 0.189 | 0.147 | 0.126 | 0.113 | 0.103 | 0.096 |
+37474.5s 892 | SPECTER2 | 0.206 | 0.154 | 0.132 | 0.118 | 0.107 | 0.099 |
+37474.5s 893 | SPECTER2-FT | 0.163 ± 0.004 | 0.141 ± 0.001 | 0.130 ± 0.002 | 0.122 ± 0.001 | 0.115 ± 0.001 | 0.109 ± 0.001 |
+37474.5s 894 | DSET2 (ours) | 0.238 ± 0.007‡ | 0.189 ± 0.003‡ | 0.161 ± 0.001‡ | 0.142 ± 0.001‡ | 0.127 ± 0.000‡ | 0.115 ± 0.001‡ |
+37474.5s 895 
+37474.5s 896 ## Recall@k
+37474.5s 897 
+37474.5s 898 | Method | k=5 | k=10 | k=15 | k=20 | k=25 | k=30 |
+37474.5s 899 |---|---|---|---|---|---|---|
+37474.5s 900 | TF-IDF | 0.217 | 0.279 | 0.319 | 0.351 | 0.375 | 0.400 |
+37474.5s 901 | BM25 | 0.214 | 0.270 | 0.311 | 0.336 | 0.358 | 0.375 |
+37474.5s 902 | SPECTER | 0.260 | 0.352 | 0.422 | 0.484 | 0.532 | 0.573 |
+37474.5s 903 | SciNCL | 0.249 | 0.350 | 0.427 | 0.486 | 0.537 | 0.582 |
+37474.5s 904 | SPECTER2 | 0.278 | 0.369 | 0.444 | 0.505 | 0.553 | 0.600 |
+37474.5s 905 | SPECTER2-FT | 0.196 ± 0.004 | 0.307 ± 0.004 | 0.404 ± 0.005 | 0.484 ± 0.006 | 0.551 ± 0.005 | 0.611 ± 0.005 |
+37474.5s 906 | DSET2 (ours) | 0.207 ± 0.007‡ | 0.305 ± 0.006‡ | 0.373 ± 0.004‡ | 0.429 ± 0.004‡ | 0.475 ± 0.005‡ | 0.519 ± 0.009‡ |
+37474.5s 907 
+37474.5s 908 ## F1@k
+37474.5s 909 
+37474.5s 910 | Method | k=5 | k=10 | k=15 | k=20 | k=25 | k=30 |
+37474.5s 911 |---|---|---|---|---|---|---|
+37474.5s 912 | TF-IDF | 0.148 | 0.132 | 0.118 | 0.109 | 0.101 | 0.095 |
+37474.5s 913 | BM25 | 0.149 | 0.131 | 0.118 | 0.106 | 0.097 | 0.090 |
+37474.5s 914 | SPECTER | 0.177 | 0.169 | 0.161 | 0.154 | 0.147 | 0.141 |
+37474.5s 915 | SciNCL | 0.172 | 0.169 | 0.162 | 0.156 | 0.150 | 0.144 |
+37474.5s 916 | SPECTER2 | 0.190 | 0.178 | 0.170 | 0.163 | 0.155 | 0.150 |
+37474.5s 917 | SPECTER2-FT | 0.141 ± 0.003 | 0.157 ± 0.002 | 0.164 ± 0.002 | 0.165 ± 0.002 | 0.164 ± 0.001 | 0.161 ± 0.001 |
+37474.5s 918 | DSET2 (ours) | 0.179 ± 0.005 | 0.191 ± 0.003† | 0.188 ± 0.002‡ | 0.180 ± 0.001‡ | 0.172 ± 0.001‡ | 0.163 ± 0.001† |
+37474.5s 919 
+37474.5s 920 ## MRR@k
+37474.5s 921 
+37474.5s 922 | Method | k=5 | k=10 | k=15 | k=20 | k=25 | k=30 |
+37474.5s 923 |---|---|---|---|---|---|---|
+37474.5s 924 | TF-IDF | 0.387 | 0.400 | 0.404 | 0.406 | 0.407 | 0.407 |
+37474.5s 925 | BM25 | 0.389 | 0.400 | 0.404 | 0.405 | 0.407 | 0.407 |
+37474.5s 926 | SPECTER | 0.424 | 0.439 | 0.444 | 0.447 | 0.448 | 0.448 |
+37474.5s 927 | SciNCL | 0.420 | 0.436 | 0.441 | 0.444 | 0.445 | 0.446 |
+37474.5s 928 | SPECTER2 | 0.456 | 0.468 | 0.474 | 0.476 | 0.477 | 0.478 |
+37474.5s 929 | SPECTER2-FT | 0.317 ± 0.007 | 0.338 ± 0.006 | 0.345 ± 0.006 | 0.348 ± 0.006 | 0.349 ± 0.006 | 0.351 ± 0.006 |
+37474.5s 930 | DSET2 (ours) | 0.423 ± 0.011† | 0.435 ± 0.011† | 0.438 ± 0.011‡ | 0.440 ± 0.011‡ | 0.441 ± 0.011‡ | 0.442 ± 0.011‡ |
+37474.5s 931 
+37474.5s 932 ## MAP@k
+37474.5s 933 
+37474.5s 934 | Method | k=5 | k=10 | k=15 | k=20 | k=25 | k=30 |
+37474.5s 935 |---|---|---|---|---|---|---|
+37474.5s 936 | TF-IDF | 0.196 | 0.186 | 0.187 | 0.188 | 0.190 | 0.192 |
+37474.5s 937 | BM25 | 0.196 | 0.184 | 0.184 | 0.185 | 0.186 | 0.188 |
+37474.5s 938 | SPECTER | 0.220 | 0.217 | 0.222 | 0.228 | 0.233 | 0.238 |
+37474.5s 939 | SciNCL | 0.217 | 0.215 | 0.221 | 0.226 | 0.232 | 0.237 |
+37474.5s 940 | SPECTER2 | 0.240 | 0.235 | 0.240 | 0.246 | 0.252 | 0.257 |
+37474.5s 941 | SPECTER2-FT | 0.156 ± 0.003 | 0.161 ± 0.002 | 0.170 ± 0.003 | 0.179 ± 0.002 | 0.188 ± 0.002 | 0.195 ± 0.002 |
+37474.5s 942 | DSET2 (ours) | 0.226 ± 0.007 | 0.211 ± 0.006 | 0.211 ± 0.005 | 0.214 ± 0.005 | 0.219 ± 0.005 | 0.223 ± 0.005 |
+37474.5s 943 
+37474.5s 944 ## Cold-start (MAP@10 on subgroup positives)
+37474.5s 945 
+37474.5s 946 | Method | Low-citation | Recently published | Overall |
+37474.5s 947 |---|---|---|---|
+37474.5s 948 | TF-IDF | 0.206 | 0.219 | 0.186 |
+37474.5s 949 | BM25 | 0.203 | 0.223 | 0.184 |
+37474.5s 950 | SPECTER | 0.231 | 0.242 | 0.217 |
+37474.5s 951 | SciNCL | 0.227 | 0.239 | 0.215 |
+37474.5s 952 | SPECTER2 | 0.252 | 0.265 | 0.235 |
+37474.5s 953 | SPECTER2-FT | 0.154 ± 0.002 | 0.159 ± 0.004 | 0.161 ± 0.002 |
+37474.5s 954 | DSET2 (ours) | 0.051 ± 0.003‡ | 0.026 ± 0.002‡ | 0.211 ± 0.006 |
+37474.5s 955 
+37474.5s 956 ## Mean attention weights (test candidates)
+37474.5s 957 
+37474.5s 958 | Group | S | C | T |
+37474.5s 959 |---|---|---|---|
+37474.5s 960 | Overall | 0.158 | 0.131 | 0.711 |
+37474.5s 961 | Low-citation | 0.146 | 0.116 | 0.738 |
+37474.5s 962 | Recently published | 0.075 | 0.068 | 0.857 |
+37474.5s 963 | High-citation | 0.269 | 0.285 | 0.447 |
+37474.5s 964 | Older papers | 0.259 | 0.206 | 0.535 |
+37474.5s 965 
+37474.5s 966 ## Failure analysis: MAP@10 by query characteristics (DSET vs SPECTER2)
+37474.5s 967 
+37474.5s 968 | Factor | Group | Queries | DSET | SPECTER2 | Δ (pp) | p (Holm) |
+37474.5s 969 |---|---|---|---|---|---|---|
+37474.5s 970 | Abstract length | Short (lowest third) | 1000 | 0.167 | 0.264 | -9.7 | 2.5e-08 |
+37474.5s 971 | Abstract length | Medium | 1015 | 0.213 | 0.227 | -1.4 | 0.32 |
+37474.5s 972 | Abstract length | Long (highest third) | 985 | 0.253 | 0.213 | +4.0 | 9.2e-08 |
+37474.5s 973 | Cross-venue references | Share <= median (0.80) | 1549 | 0.173 | 0.283 | -11.0 | 7.1e-18 |
+37474.5s 974 | Cross-venue references | Share > median (0.80) | 1451 | 0.251 | 0.183 | +6.9 | 4.8e-22 |
+37474.5s 975 | Uncited references | Share <= median (0.41) | 1500 | 0.338 | 0.174 | +16.4 | 5.7e-86 |
+37474.5s 976 | Uncited references | Share > median (0.41) | 1500 | 0.083 | 0.295 | -21.2 | 5.7e-86 |
+37474.5s 977 
+37474.5s 978 ## DSET configurations (main method selected on validation: DSET2)
+37474.5s 979 
+37474.5s 980 | Configuration | Seeds | Val MAP@10 | Test MAP@10 | Test P@5 | Low-citation MAP@10 | Mean α_t |
+37474.5s 981 |---|---|---|---|---|---|---|
+37474.5s 982 | DSET | 3 | 0.216 ± 0.001 | 0.205 ± 0.003 | 0.233 | 0.033 | 0.90 |
+37474.5s 983 | DSET2 | 3 | 0.233 ± 0.010 | 0.211 ± 0.006 | 0.238 | 0.051 | 0.71 |
+37474.5s 984 
+37477.6s 985 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+37477.6s 986 cells[i][c] = re.sub('\\\\\|', '|', cell)
+37477.8s 987 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+37477.8s 988 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+37478.5s 989 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+37478.7s 990 [NbConvertApp] Writing 62156 bytes to __notebook__.ipynb
+37481.3s 991 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+37481.9s 992 [NbConvertApp] Writing 366423 bytes to __results__.html
